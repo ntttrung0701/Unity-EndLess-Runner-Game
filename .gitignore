@@ -1,0 +1,60 @@
+# ========================================== #
+#   .gitignore CHUẨN CHO DỰ ÁN UNITY         #
+# ========================================== #
+
+# Thư mục rác tự sinh của Unity (BẮT BUỘC PHẢI CHẶN)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+/[Mm]emoryCaptures/
+
+# Chặn thư mục cache của Android/Gradle (Nguyên nhân gây tràn dung lượng)
+.gradle/
+/[Cc]aptures/
+
+# Không bao giờ chặn các file .meta của Assets
+!/[Aa]ssets/**/*.meta
+
+# Các file rác sinh ra do IDE (Visual Studio, Rider, VS Code)
+.vs/
+.idea/
+.vscode/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# File rác do Unity sinh ra khi Crash
+sysinfo.txt
+
+# Các file bản build thành phẩm (Nặng, không nên đưa lên Git)
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# Các file ẩn hệ thống của Windows và macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
